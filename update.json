@@ -1,6 +1,6 @@
 {
-  "version": "v1.106.4-r19",
-  "versionCode": 19,
-  "zipUrl": "https://github.com/RyTries/tailscaled-native-ksu/releases/download/v1.106.4-r19/tailscaled-native-1.106.4-r19-arm64.zip",
+  "version": "v1.106.4-r20",
+  "versionCode": 20,
+  "zipUrl": "https://github.com/RyTries/tailscaled-native-ksu/releases/download/v1.106.4-r20/tailscaled-native-1.106.4-r20-arm64.zip",
   "changelog": "https://raw.githubusercontent.com/RyTries/tailscaled-native-ksu/main/changelog.md"
 }
